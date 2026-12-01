@@ -1,0 +1,11 @@
+i = int(input())
+f = float(input())
+c = input().strip()
+l = int(input())
+d = float(input())
+
+print(i)
+print(f)
+print(c)
+print(l)
+print(d)
