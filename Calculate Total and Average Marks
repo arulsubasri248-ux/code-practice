@@ -1,0 +1,13 @@
+student_name = input().strip()
+sub1 = int(input())
+sub2 = int(input())
+sub3 = int(input())
+sub4 = int(input())
+sub5 = int(input())
+
+total = sub1 + sub2 + sub3 + sub4 + sub5
+average = total / 5
+
+print(f"Student Name: {student_name}")
+print(f"Total Marks: {total}")
+print(f"Average Marks: {average:.2f}")
