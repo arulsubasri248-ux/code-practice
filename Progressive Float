@@ -1,0 +1,10 @@
+import struct
+     
+price = float(input())
+price = struct.unpack('f',struct.pack('f',price))[0]
+print(f"{price:.5f}")
+print(f"{price:.4f}")
+print(f"{price:.3f}")
+print(f"{price:.2f}")
+print(f"{price:.1f}")
+print(f"{price:.0f}")
