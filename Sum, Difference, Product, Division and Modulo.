@@ -1,0 +1,10 @@
+a, b = map(int, input().split())
+
+q = int(a / b)
+r = a - q * b
+
+print(a + b)
+print(a - b)
+print(a * b)
+print(q)
+print(r)
