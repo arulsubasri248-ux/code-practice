@@ -1,0 +1,17 @@
+emp_salary = float(input())
+emp_exp = float(input())
+if emp_salary >0:
+  if emp_exp >=0: 
+    if emp_exp > 10:
+      Bonus = emp_salary * 0.20
+    elif emp_exp >= 6:
+      Bonus = emp_salary * 0.15
+    elif emp_exp >= 3:
+      Bonus = emp_salary * 0.10
+    else:
+      Bonus = emp_salary * 0.05
+      
+        
+    Final_Salary = Bonus + emp_salary
+    print(f"Bonus: Rs. {Bonus:.1f}")
+    print(f"Final Salary: Rs. {Final_Salary:.1f}")
