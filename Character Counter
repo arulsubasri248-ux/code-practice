@@ -1,0 +1,18 @@
+text = input()
+U = 0
+L = 0
+D = 0
+S = 0
+for ch in text:
+  if ch.isupper():
+    U = U + 1
+  elif ch.islower():
+    L = L + 1
+  elif ch.isdigit():
+    D = D + 1
+  else:
+    S = S + 1
+print(U)
+print(L)
+print(D)
+print(S)
